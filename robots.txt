@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://thanhhieu13.github.io/xauusd-risk-guide/sitemap.xml
